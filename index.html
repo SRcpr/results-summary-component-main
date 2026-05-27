@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Results summary component</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      .attribution {
+        font-size: 0.6875rem;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card flex flex-column">
+      <main class="main flex flex-column flex-content-center flex-item-center">
+        <h2>Your Result</h2>
+        <div
+          class="score flex flex-column flex-content-center flex-item-center"
+        >
+          <span class="get__score">76</span>
+          <span class="total__score"> of 100</span>
+        </div>
+        <h2>Great</h2>
+        <p>
+          You scored higher than 65% of the people who have taken these tests.
+        </p>
+      </main>
+      <section class="section">
+        <h3>Summary</h3>
+        <div id="showlist"></div>
+        <button class="btn">Continue</button>
+      </section>
+    </div>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
